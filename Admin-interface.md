@@ -17,7 +17,7 @@ The admin password is always logged in the console on startup and after it's cha
 3. The IP address column shows the IP addresses of the users.
 4. The "Transmitting to nodes" column shows for which nodes a user has toggled transmission.
 5. The "Disconnect" column let's you disconnect the users. They will redirected to the [disconnected page]()
-6. The "Ban" column let's you ban users. They will not be able to reconnect unless they are unbanned in the [settings]().
+6. The "Ban" column let's you ban users. They will not be able to reconnect unless they are unbanned in the [settings](https://github.com/gelaechter/ArtNetDirector/wiki/Admin-interface#settings).
 
 ***
 
