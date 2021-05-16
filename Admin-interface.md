@@ -1,4 +1,4 @@
-The admin interface allows you to perform administrative functions like creating new Art-Net nodes, disconnect and banning users, or reading the log of the application.
+The admin interface allows you to perform administrative functions like creating new Art-Net nodes, disconnecting and banning users, or reading the log of the application.
 
 ***
 
