@@ -1,16 +1,15 @@
-# Admin interface
 The admin interface allows you to perform administrative functions like creating new Art-Net nodes, disconnect and banning users, or reading the log of the application.
 
 ***
 
-## Login
+# Login
 When opening the admin page you have to login once using the admin password. After that your IP address is authorized and you will not be asked the password again until either the server restarts or the admin password is changed.
 The admin password is always logged in the console on startup and after it's changed.
 ![Admin password](https://github.com/gelaechter/ArtNetDirector/blob/master/.github/wiki/admin/password.png)
 
 ***
 
-## Users
+# Users
 ![Admin users page](https://github.com/gelaechter/ArtNetDirector/blob/master/.github/wiki/admin/users.png)
 1. The navigation bar let's you select between different things to manage. Users, nodes, the log, or the settings.
 2. The username column shows the usernames of the users. They can be edited by clicking the pencil.
@@ -21,7 +20,7 @@ The admin password is always logged in the console on startup and after it's cha
 
 ***
 
-## Nodes
+# Nodes
 ![Admin users page](https://github.com/gelaechter/ArtNetDirector/blob/master/.github/wiki/admin/nodes.png)
 1. The name column shows the name of the node. This is what the users see on the [user page]
 2. The IP address column shows the configured IP address of the node. This is where the Art-Net packets from the users will be sent.
@@ -40,7 +39,7 @@ The admin password is always logged in the console on startup and after it's cha
 
 ***
 
-## Log
+# Log
 The log page mirrors the logging output of the Server-side code. This can be useful for diagnosing server-side problems from the client.
 If there are unread parts of the log a small red dot will appear next to it.
 
@@ -48,7 +47,7 @@ If there are unread parts of the log a small red dot will appear next to it.
 
 ***
 
-## Settings
+# Settings
 ![Settings page](https://github.com/gelaechter/ArtNetDirector/blob/master/.github/wiki/admin/settings.png)
 1. The "Banend users" card gives you an overview of the banned users and let's you unban users by pressing the "Unban user" button.
 2. The "Change admin password" card let's you change the admin password the two password fields have to match.
