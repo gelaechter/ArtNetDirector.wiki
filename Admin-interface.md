@@ -52,3 +52,10 @@ If there are unread parts of the log a small red dot will appear next to it.
 1. The "Banend users" card gives you an overview of the banned users and let's you unban users by pressing the "Unban user" button.
 2. The "Change admin password" card let's you change the admin password the two password fields have to match.
 3. The "Port Settings" card let's you change the port of the Webserver. It is 7000 by default. On change the server will restart and try to apply the new port. If that doesn't work it will revert to the old port. Ports under 1024 are only allowed on linux if you run the server with admin privileges.
+
+***
+
+# File
+![Settings page](https://github.com/gelaechter/ArtNetDirector/blob/master/.github/wiki/admin/file.png)
+1. The "Open" button lets you load a file into the application. This opens a file dialog to open a file from your computer. It then loads Users and Nodes from a .atd file.
+2. The "File" button lets you save a file to disk. Users and Nodes along with all their properties are saved into that file.
