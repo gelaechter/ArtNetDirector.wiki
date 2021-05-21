@@ -1,3 +1,6 @@
+<details>
+<summary>🇬🇧 English</summary>
+
 * [Home](https://github.com/gelaechter/ArtNetDirector/wiki)
 * [User interface](https://github.com/gelaechter/ArtNetDirector/wiki/User-interface)
 * [Admin interface](https://github.com/gelaechter/ArtNetDirector/wiki/Admin-interface)
@@ -10,3 +13,4 @@
 * [Other pages](https://github.com/gelaechter/ArtNetDirector/wiki/Other-pages)
   * [Disconnected page](https://github.com/gelaechter/ArtNetDirector/wiki/Other-pages#disconnected-page)
   * [Banned page](https://github.com/gelaechter/ArtNetDirector/wiki/Other-pages#banned-page)
+</details>
