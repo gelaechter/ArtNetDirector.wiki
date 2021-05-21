@@ -1,3 +1,35 @@
+<!-- PROJEKTLOGO -->
+<p align="center">
+  <a href="https://github.com/gelaechter/ArtNetDirector/wiki">🇬🇧 English</a>
+  &nbsp;
+  <a href="https://github.com/gelaechter/ArtNetDirector/wiki/De:Home">🇩🇪 Deutsch</a>
+</p>
+<p align="center">
+
+
+</br>
+
+  <a href="https://github.com/gelaechter/ArtNetDirector">
+    <img src="https://github.com/gelaechter/ArtNetDirector/blob/master/src/main/resources/banner.png" alt="Logo" width="400">
+    </a>
+
+<h1 align="center">ArtNet Director</h1>
+
+  <p align="center">
+    A client-server based application for the selective redirection of Art-Net packets.
+    <br />
+    <a href="https://github.com/gelaechter/ArtNetDirector/wiki"><strong>Explore the docs »</strong></a>
+    <br />
+    <br />
+    <a href="https://github.com/gelaechter/ArtNetDirector/issues">Report Bug</a>
+    ·
+    <a href="https://github.com/gelaechter/ArtNetDirector/issues">Request Feature</a>
+    ·
+    <a href="https://github.com/gelaechter/ArtNetDirector/issues">Ask a Question</a>
+
+  </p>
+</p>
+
 # About
 ArtNet Director is a Client-Server based application, for the selective redirection of Art-Net packets. Its original purpose is to facilitate switching between multiple users when restricted to a limited amount of Art-Net nodes. An example for this is a classroom of people sharing a single lamp rig connected to a single Art-Net node. Pupils can then quickly switch between who uses that node.
 
