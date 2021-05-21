@@ -18,9 +18,6 @@
   <p align="center">
     A client-server based application for the selective redirection of Art-Net packets.
     <br />
-    <a href="https://github.com/gelaechter/ArtNetDirector/wiki"><strong>Explore the docs »</strong></a>
-    <br />
-    <br />
     <a href="https://github.com/gelaechter/ArtNetDirector/issues">Report Bug</a>
     ·
     <a href="https://github.com/gelaechter/ArtNetDirector/issues">Request Feature</a>
